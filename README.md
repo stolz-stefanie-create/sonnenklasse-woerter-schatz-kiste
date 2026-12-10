@@ -1,0 +1,1 @@
+# sonnenklasse-woerter-schatz-kiste
